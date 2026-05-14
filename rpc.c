@@ -32,6 +32,9 @@ int main() {
     char inputChar;
     double operandA, operandB, userNumber;
 
+    printf("--- Reverse Polish Calculator ---\n");
+    printf("Instructions: Use '?' to enter a number, operators (+, -, *, /), and '=' to print the result.\n\n");
+
     // Continuously read characters from input
     while (scanf(" %c", &inputChar) != EOF) {
         switch (inputChar) {
